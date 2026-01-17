@@ -1,0 +1,6 @@
+"use strict"
+
+let sayi1= Number(prompt("Toplamak istediğiniz ilk sayıyı giriniz"));
+let sayi2= Number(prompt("İkinci sayıyı giriniz."));
+
+alert (Number(sayi1+sayi2));
